@@ -4,7 +4,7 @@ When does a larger surface code protect a logical qubit more reliably? This proj
 
 ## Surface-code results
 
-![Logical failure probability versus physical noise for rotated surface codes of distance 3, 5, and 7](threshold_results/threshold.png)
+<img width="632" height="418" alt="Screenshot 2026-12-01 at 2 27 00 PM" src="https://github.com/user-attachments/assets/5513ef8a-c829-4f3c-87a1-ff92d80b4947" />
 
 The saved Z-memory experiment used 20,000 shots at each of 13 noise settings per distance, with as many rounds of error detection as the code distance. Two neighboring settings show where the curves change order.
 
